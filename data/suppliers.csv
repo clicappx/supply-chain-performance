@@ -1,0 +1,33 @@
+supplier_id,category,audit_status
+SUP11,Meat & poultry,Valid
+SUP12,Meat & poultry,Valid
+SUP13,Meat & poultry,Valid
+SUP14,Meat & poultry,Expired
+SUP21,Dairy,Valid
+SUP22,Dairy,Valid
+SUP23,Dairy,Valid
+SUP24,Dairy,Valid
+SUP31,Fresh produce,Valid
+SUP32,Fresh produce,Valid
+SUP33,Fresh produce,Valid
+SUP34,Fresh produce,Expired
+SUP41,Bakery,Valid
+SUP42,Bakery,Expired
+SUP43,Bakery,Valid
+SUP44,Bakery,Valid
+SUP51,Beverages,Valid
+SUP52,Beverages,Valid
+SUP53,Beverages,Expired
+SUP54,Beverages,Valid
+SUP61,Packaging,Valid
+SUP62,Packaging,Valid
+SUP63,Packaging,Expired
+SUP64,Packaging,Valid
+SUP71,Cleaning,Valid
+SUP72,Cleaning,Valid
+SUP73,Cleaning,Expired
+SUP74,Cleaning,Valid
+SUP81,Equipment,Valid
+SUP82,Equipment,Valid
+SUP83,Equipment,Valid
+SUP84,Equipment,Valid
