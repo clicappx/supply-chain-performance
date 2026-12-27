@@ -59,4 +59,4 @@ python -m pytest       # runs the checks
 
 ## Author
 
-Luiz Cesar Costa Raymundo, economist. [LinkedIn](https://www.linkedin.com/in/luiz-cesar-399367a7)
+Luiz Cesar Costa Raymundo, economist. [LinkedIn](https://www.linkedin.com/in/luizcesarcosta)
